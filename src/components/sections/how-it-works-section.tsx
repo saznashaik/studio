@@ -49,30 +49,22 @@ export function HowItWorksSection() {
             </p>
           </div>
         </div>
-        <div className="relative mx-auto max-w-3xl pt-16">
-          <div className="absolute left-1/2 top-0 bottom-0 w-px bg-primary/30 hidden md:block" />
+        <div className="mx-auto grid max-w-5xl items-start gap-8 pt-12 sm:grid-cols-2 md:grid-cols-3">
           {steps.map((step, index) => (
-            <div key={index} className="relative mb-12 flex items-center w-full md:[&>div:nth-child(even)]:flex-row-reverse">
-              <div className="flex w-full items-center gap-8">
-                <div className="hidden md:flex w-1/2"></div>
-                <div className="w-full md:w-1/2">
-                  <Card className="bg-card text-left transform transition-all hover:-translate-y-1 hover:shadow-lg w-full">
-                    <CardHeader className="flex flex-row items-center gap-4">
-                      <div className="bg-primary/10 p-3 rounded-md">
-                        <step.icon className="h-6 w-6 text-primary" />
-                      </div>
-                      <CardTitle className="font-headline text-lg">{step.title}</CardTitle>
-                    </CardHeader>
-                    <CardContent>
-                      <p className="text-muted-foreground">{step.description}</p>
-                    </CardContent>
-                  </Card>
+            <Card key={index} className="bg-card text-left transform transition-all hover:-translate-y-1 hover:shadow-lg w-full">
+              <CardHeader className="flex flex-row items-start gap-4">
+                <div className="bg-primary/10 p-3 rounded-md">
+                  <step.icon className="h-6 w-6 text-primary" />
                 </div>
-              </div>
-              <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 hidden md:flex items-center justify-center w-10 h-10 rounded-full bg-primary text-primary-foreground font-bold">
-                {index + 1}
-              </div>
-            </div>
+                <div className="space-y-1">
+                  <p className="text-sm font-semibold text-primary">{`Step ${index + 1}`}</p>
+                  <CardTitle className="font-headline text-lg">{step.title}</CardTitle>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground">{step.description}</p>
+              </CardContent>
+            </Card>
           ))}
         </div>
       </div>
