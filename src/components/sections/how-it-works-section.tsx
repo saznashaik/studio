@@ -1,6 +1,6 @@
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ShoppingCart, ToyBrick, Satellite, Route, ScanSearch, PackageCheck, ArrowRight, ArrowDown } from "lucide-react";
+import { ShoppingCart, ToyBrick, Satellite, Route, ScanSearch, PackageCheck } from "lucide-react";
 
 const steps = [
   {
@@ -49,48 +49,33 @@ export function HowItWorksSection() {
             </p>
           </div>
         </div>
-        <div className="relative mx-auto max-w-7xl pt-16">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-8 gap-y-12">
-            {steps.map((step, index) => (
-              <div key={index} className="relative flex flex-col items-center">
-                 {/* Desktop Arrows */}
-                 {index > 0 && index < 3 && (
-                    <ArrowRight className="absolute top-1/2 -left-4 -translate-y-1/2 w-8 h-8 text-primary/50 hidden md:block" />
-                  )}
-                  {index > 3 && (
-                    <ArrowRight className="absolute top-1/2 -left-4 -translate-y-1/2 w-8 h-8 text-primary/50 hidden md:block" />
-                  )}
-                  {index === 2 && (
-                    <div className="absolute top-full left-full -translate-x-1/2 mt-4 hidden md:block">
-                        <svg width="100" height="60" viewBox="0 0 100 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M1 1 C 1 30, 99 30, 99 59" stroke="hsl(var(--primary) / 0.5)" strokeWidth="2" strokeDasharray="4 4" fill="none" />
-                            <path d="M95 55 L99 59 L95 63" stroke="hsl(var(--primary) / 0.5)" strokeWidth="2" fill="none" />
-                        </svg>
-                    </div>
-                  )}
-
-                  {/* Mobile Arrows */}
-                  {index < steps.length - 1 && (
-                    <ArrowDown className="absolute top-full -mt-2 w-8 h-8 text-primary/50 md:hidden" />
-                  )}
-
-                <Card className="bg-card text-left transform transition-all hover:-translate-y-1 hover:shadow-lg w-full">
-                  <CardHeader className="flex flex-row items-center gap-4">
-                    <div className="bg-primary/10 p-3 rounded-md">
-                      <step.icon className="h-6 w-6 text-primary" />
-                    </div>
-                    <CardTitle className="font-headline text-lg">{step.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground">{step.description}</p>
-                  </CardContent>
-                </Card>
+        <div className="relative mx-auto max-w-3xl pt-16">
+          <div className="absolute left-1/2 top-0 bottom-0 w-px bg-primary/30 hidden md:block" />
+          {steps.map((step, index) => (
+            <div key={index} className="relative mb-12 flex items-center w-full md:[&>div:nth-child(even)]:flex-row-reverse">
+              <div className="flex w-full items-center gap-8">
+                <div className="hidden md:flex w-1/2"></div>
+                <div className="w-full md:w-1/2">
+                  <Card className="bg-card text-left transform transition-all hover:-translate-y-1 hover:shadow-lg w-full">
+                    <CardHeader className="flex flex-row items-center gap-4">
+                      <div className="bg-primary/10 p-3 rounded-md">
+                        <step.icon className="h-6 w-6 text-primary" />
+                      </div>
+                      <CardTitle className="font-headline text-lg">{step.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                      <p className="text-muted-foreground">{step.description}</p>
+                    </CardContent>
+                  </Card>
+                </div>
               </div>
-            ))}
-          </div>
+              <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 hidden md:flex items-center justify-center w-10 h-10 rounded-full bg-primary text-primary-foreground font-bold">
+                {index + 1}
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>
   );
 }
-
