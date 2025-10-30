@@ -2,7 +2,7 @@
 "use client";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { CheckCircle, Clock, Frown, PackageX, PhoneIncoming } from "lucide-react";
+import { CheckCircle, Clock, Frown, PackageX, PhoneIncoming, Puzzle, ShieldCheck, AreaChart, LocateFixed, GitBranch, HeartHandshake } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 
@@ -24,6 +24,39 @@ const challenges = [
     text: "Support lines are overwhelmed with \"Where's my order?\" calls.",
   },
 ]
+
+const enterpriseFeatures = [
+    {
+        icon: LocateFixed,
+        title: "Unmatched Precision",
+        description: "Our proprietary AI and sensor fusion tech goes beyond GPS to find the exact location inside any building.",
+    },
+    {
+        icon: Puzzle,
+        title: "Seamless Integration",
+        description: "Our SDK is designed for easy integration into your existing driver apps and logistics platforms.",
+    },
+    {
+        icon: ShieldCheck,
+        title: "Enhanced Security",
+        description: "Geo-tagged photo evidence at the precise point of delivery ensures undeniable proof of delivery.",
+    },
+    {
+        icon: AreaChart,
+        title: "Actionable Analytics",
+        description: "Sync all delivery data to a central dashboard to monitor performance and optimize operations.",
+    },
+    {
+        icon: GitBranch,
+        title: "Scalable & Reliable",
+        description: "Built on a robust cloud infrastructure to handle millions of deliveries without a hitch.",
+    },
+    {
+        icon: HeartHandshake,
+        title: "Dedicated Support",
+        description: "Our team of experts is here to ensure a smooth integration and provide ongoing support.",
+    },
+];
 
 export function ProblemSolutionSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -84,32 +117,31 @@ export function ProblemSolutionSection() {
             ))}
           </div>
 
-          <div className="mt-8">
-            <Card className={cn("bg-primary/10 border-primary/50 transition-all duration-700 ease-out delay-[500ms] transform", isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}>
-              <CardHeader>
-                <CardTitle className="flex flex-col items-center gap-3 text-center">
-                  <CheckCircle className="h-12 w-12 text-primary" />
-                  <span className="font-headline text-2xl md:text-3xl text-primary">The Keiros Way: Pinpoint Precision</span>
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 text-center">
-                  <div className="flex flex-col items-center">
-                      <p className="text-primary/90 font-semibold">Hyper-accurate indoor navigation guides drivers to the exact spot.</p>
-                  </div>
-                  <div className="flex flex-col items-center">
-                      <p className="text-primary/90 font-semibold">Proof of delivery with photo confirmation at the correct location.</p>
-                  </div>
-                  <div className="flex flex-col items-center">
-                      <p className="text-primary/90 font-semibold">Customers get their packages faster and with more confidence.</p>
-                  </div>
-                  <div className="flex flex-col items-center">
-                      <p className="text-primary/90 font-semibold">Operational costs decrease as efficiency and accuracy increase.</p>
-                  </div>
+          <div className={cn("mt-12 transition-all duration-700 ease-out delay-[500ms] transform", isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}>
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+              <div className="lg:col-span-1">
+                <div className="sticky top-28">
+                  <p className="font-headline text-primary font-semibold tracking-wide uppercase">Why Keiros?</p>
+                  <h3 className="font-headline text-3xl font-bold mt-2">Enterprise-Grade Features</h3>
+                  <p className="mt-4 text-muted-foreground">We've built a comprehensive solution to tackle the most complex aspects of last-mile delivery.</p>
                 </div>
-              </CardContent>
-            </Card>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:col-span-2 gap-6">
+                {enterpriseFeatures.map((feature, index) => (
+                    <Card key={index} className="bg-secondary/50">
+                        <CardHeader className="flex flex-row items-center gap-4">
+                            <feature.icon className="h-8 w-8 text-primary" />
+                            <CardTitle className="font-headline text-xl">{feature.title}</CardTitle>
+                        </CardHeader>
+                        <CardContent>
+                            <p className="text-muted-foreground">{feature.description}</p>
+                        </CardContent>
+                    </Card>
+                ))}
+              </div>
+            </div>
           </div>
+
         </div>
       </div>
     </section>
