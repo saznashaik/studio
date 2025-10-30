@@ -2,9 +2,28 @@
 "use client";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { XCircle, CheckCircle } from "lucide-react";
+import { CheckCircle, Clock, Frown, PackageX, PhoneIncoming } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
+
+const challenges = [
+  {
+    icon: PackageX,
+    text: "Deliveries marked 'delivered' but are nowhere to be found.",
+  },
+  {
+    icon: Clock,
+    text: "Drivers waste precious time searching complex buildings.",
+  },
+  {
+    icon: Frown,
+    text: "Customer satisfaction plummets with every missing parcel.",
+  },
+  {
+    icon: PhoneIncoming,
+    text: "Support lines are overwhelmed with \"Where's my order?\" calls.",
+  },
+]
 
 export function ProblemSolutionSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -46,35 +65,51 @@ export function ProblemSolutionSection() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-2 mt-12">
-          <Card className={cn("bg-destructive/10 border-destructive/50 transition-all duration-700 ease-out transform", isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}>
-            <CardHeader>
-              <CardTitle className="flex items-center gap-3">
-                <XCircle className="h-8 w-8 text-destructive" />
-                <span className="font-headline text-2xl text-destructive">The Old Way: Uncertainty</span>
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-2 text-destructive/90">
-                <p>Deliveries marked 'delivered' but are nowhere to be found.</p>
-                <p>Drivers waste precious time searching complex buildings.</p>
-                <p>Customer satisfaction plummets with every missing parcel.</p>
-                <p>Support lines are overwhelmed with "Where's my order?" calls.</p>
-            </CardContent>
-          </Card>
-          <Card className={cn("bg-primary/10 border-primary/50 transition-all duration-700 ease-out delay-200 transform", isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}>
-            <CardHeader>
-              <CardTitle className="flex items-center gap-3">
-                <CheckCircle className="h-8 w-8 text-primary" />
-                <span className="font-headline text-2xl text-primary">The Keiros Way: Pinpoint Precision</span>
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-2 text-primary/90">
-                <p>Hyper-accurate indoor navigation guides drivers to the exact spot.</p>
-                <p>Proof of delivery with photo confirmation at the correct location.</p>
-                <p>Customers get their packages faster and with more confidence.</p>
-                <p>Operational costs decrease as efficiency and accuracy increase.</p>
-            </CardContent>
-          </Card>
+        <div className="mx-auto grid max-w-7xl items-start gap-8 mt-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {challenges.map((challenge, index) => (
+              <Card 
+                key={index} 
+                className={cn(
+                  "bg-destructive/10 border-destructive/50 transition-all duration-700 ease-out transform",
+                  isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+                )}
+                style={{ transitionDelay: `${index * 100}ms` }}
+              >
+                <CardContent className="p-6 flex flex-col items-center text-center">
+                  <challenge.icon className="h-10 w-10 text-destructive mb-4" />
+                  <p className="text-destructive/90 font-medium">{challenge.text}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+
+          <div className="mt-8">
+            <Card className={cn("bg-primary/10 border-primary/50 transition-all duration-700 ease-out delay-[500ms] transform", isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}>
+              <CardHeader>
+                <CardTitle className="flex flex-col items-center gap-3 text-center">
+                  <CheckCircle className="h-12 w-12 text-primary" />
+                  <span className="font-headline text-2xl md:text-3xl text-primary">The Keiros Way: Pinpoint Precision</span>
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                  <div className="flex flex-col items-center">
+                      <p className="text-primary/90 font-semibold">Hyper-accurate indoor navigation guides drivers to the exact spot.</p>
+                  </div>
+                  <div className="flex flex-col items-center">
+                      <p className="text-primary/90 font-semibold">Proof of delivery with photo confirmation at the correct location.</p>
+                  </div>
+                  <div className="flex flex-col items-center">
+                      <p className="text-primary/90 font-semibold">Customers get their packages faster and with more confidence.</p>
+                  </div>
+                  <div className="flex flex-col items-center">
+                      <p className="text-primary/90 font-semibold">Operational costs decrease as efficiency and accuracy increase.</p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
         </div>
       </div>
     </section>
