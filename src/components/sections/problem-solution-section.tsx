@@ -1,10 +1,41 @@
 
+"use client";
+
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { XCircle, CheckCircle } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { cn } from "@/lib/utils";
 
 export function ProblemSolutionSection() {
+  const [isVisible, setIsVisible] = useState(false);
+  const sectionRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      {
+        rootMargin: "0px 0px -200px 0px",
+      }
+    );
+
+    if (sectionRef.current) {
+      observer.observe(sectionRef.current);
+    }
+
+    return () => {
+      if (sectionRef.current) {
+        observer.unobserve(sectionRef.current);
+      }
+    };
+  }, []);
+
   return (
-    <section id="solution" className="w-full py-12 md:py-24 lg:py-32">
+    <section id="solution" ref={sectionRef} className="w-full py-12 md:py-24 lg:py-32">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
@@ -16,7 +47,7 @@ export function ProblemSolutionSection() {
           </div>
         </div>
         <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-2 mt-12">
-          <Card className="bg-destructive/10 border-destructive/50">
+          <Card className={cn("bg-destructive/10 border-destructive/50 transition-all duration-700 ease-out transform", isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}>
             <CardHeader>
               <CardTitle className="flex items-center gap-3">
                 <XCircle className="h-8 w-8 text-destructive" />
@@ -30,7 +61,7 @@ export function ProblemSolutionSection() {
                 <p>Support lines are overwhelmed with "Where's my order?" calls.</p>
             </CardContent>
           </Card>
-          <Card className="bg-primary/10 border-primary/50">
+          <Card className={cn("bg-primary/10 border-primary/50 transition-all duration-700 ease-out delay-200 transform", isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}>
             <CardHeader>
               <CardTitle className="flex items-center gap-3">
                 <CheckCircle className="h-8 w-8 text-primary" />
