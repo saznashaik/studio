@@ -47,6 +47,42 @@
       "description": "A placeholder image for a video player, showing a delivery person using a phone.",
       "imageUrl": "https://images.unsplash.com/photo-1659353741484-314fb43eabb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGVsaXZlcnklMjB2aWRlb3xlbnwwfHx8fDE3NjE4MDIwNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "delivery video"
+    },
+    {
+      "id": "customer-ordering-2",
+      "description": "An illustration of a person adding items to a shopping cart online.",
+      "imageUrl": "https://raw.createusercontent.com/8792c89b-0bf2-4225-b3ad-008b2b9fb3d1/",
+      "imageHint": "online order"
+    },
+    {
+      "id": "iot-device-2",
+      "description": "An illustration of a smart tracking device.",
+      "imageUrl": "https://raw.createusercontent.com/4deefa16-765f-4301-8403-6283538e3a72/",
+      "imageHint": "iot tracker"
+    },
+    {
+      "id": "satellite-view-2",
+      "description": "An illustration of a satellite orbiting Earth.",
+      "imageUrl": "https://raw.createusercontent.com/8792c89b-0bf2-4225-b3ad-008b2b9fb3d1/",
+      "imageHint": "satellite space"
+    },
+    {
+      "id": "driver-navigation",
+      "description": "An illustration showing a delivery driver's navigation route on a map.",
+      "imageUrl": "https://raw.createusercontent.com/abdfccf7-6ef1-446c-a43a-28bd7bef0727/",
+      "imageHint": "driver map"
+    },
+    {
+      "id": "indoor-pinpoint",
+      "description": "An illustration showing a pinpoint on a specific apartment in a building.",
+      "imageUrl": "https://raw.createusercontent.com/9fde1a1f-004c-4744-b25d-0464d6d5a725/",
+      "imageHint": "apartment pinpoint"
+    },
+    {
+      "id": "proof-and-sync",
+      "description": "An illustration showing a photo being taken and synced with a dashboard.",
+      "imageUrl": "https://raw.createusercontent.com/abdfccf7-6ef1-446c-a43a-28bd7bef0727/",
+      "imageHint": "photo sync"
     }
   ]
 }
