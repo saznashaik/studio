@@ -81,6 +81,7 @@ export function ProblemSolutionSection() {
 
     return () => {
       if (sectionRef.current) {
+        // eslint-disable-next-line react-hooks/exhaustive-deps
         observer.unobserve(sectionRef.current);
       }
     };
@@ -104,10 +105,10 @@ export function ProblemSolutionSection() {
               <Card 
                 key={index} 
                 className={cn(
-                  "bg-destructive/10 border-destructive/50 transition-all duration-700 ease-out transform animate-float",
+                  "bg-destructive/10 border-destructive/50 transition-all duration-700 ease-out transform",
                   isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                 )}
-                style={{ transitionDelay: `${index * 100}ms`, animationDelay: `${index * 250}ms` }}
+                style={{ transitionDelay: `${index * 100}ms` }}
               >
                 <CardContent className="p-6 flex flex-col items-center text-center">
                   <challenge.icon className="h-10 w-10 text-destructive mb-4" />
@@ -131,8 +132,11 @@ export function ProblemSolutionSection() {
                 {enterpriseFeatures.map((feature, index) => (
                     <Card 
                       key={index} 
-                      className="bg-secondary/50 animate-float"
-                      style={{ animationDelay: `${(index + 4) * 250}ms` }}
+                      className={cn(
+                        "bg-secondary/50 transition-all duration-700 ease-out transform",
+                        isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+                      )}
+                      style={{ transitionDelay: `${(index + 4) * 100}ms` }}
                     >
                         <CardHeader className="flex flex-row items-center gap-4">
                             <feature.icon className="h-8 w-8 text-primary" />
