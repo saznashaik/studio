@@ -2,7 +2,7 @@
 "use client";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { CheckCircle, Clock, Frown, PackageX, PhoneIncoming, Puzzle, ShieldCheck, AreaChart, LocateFixed, GitBranch, HeartHandshake } from "lucide-react";
+import { CheckCircle, Clock, Frown, PackageX, PhoneIncoming, LocateFixed, Satellite, Globe, Puzzle, AreaChart, Camera } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 
@@ -28,33 +28,33 @@ const challenges = [
 const enterpriseFeatures = [
     {
         icon: LocateFixed,
-        title: "Unmatched Precision",
-        description: "Our proprietary AI and sensor fusion tech goes beyond GPS to find the exact location inside any building.",
+        title: "Centimeter Precision",
+        description: "Sub-meter accuracy for indoor positioning.",
+    },
+    {
+        icon: Satellite,
+        title: "Real-time Tracking",
+        description: "Live updates throughout delivery process.",
+    },
+    {
+        icon: Globe,
+        title: "Multi-satellite Network",
+        description: "Global coverage with redundancy.",
     },
     {
         icon: Puzzle,
-        title: "Seamless Integration",
-        description: "Our SDK is designed for easy integration into your existing driver apps and logistics platforms.",
-    },
-    {
-        icon: ShieldCheck,
-        title: "Enhanced Security",
-        description: "Geo-tagged photo evidence at the precise point of delivery ensures undeniable proof of delivery.",
+        title: "SDK Integration",
+        description: "Easy integration with existing systems.",
     },
     {
         icon: AreaChart,
-        title: "Actionable Analytics",
-        description: "Sync all delivery data to a central dashboard to monitor performance and optimize operations.",
+        title: "Analytics Dashboard",
+        description: "Comprehensive delivery insights.",
     },
     {
-        icon: GitBranch,
-        title: "Scalable & Reliable",
-        description: "Built on a robust cloud infrastructure to handle millions of deliveries without a hitch.",
-    },
-    {
-        icon: HeartHandshake,
-        title: "Dedicated Support",
-        description: "Our team of experts is here to ensure a smooth integration and provide ongoing support.",
+        icon: Camera,
+        title: "Proof of Delivery",
+        description: "Photo confirmation and digital signatures.",
     },
 ];
 
@@ -122,7 +122,7 @@ export function ProblemSolutionSection() {
               <div className="lg:col-span-1">
                 <div className="sticky top-28">
                   <p className="font-headline text-primary font-semibold tracking-wide uppercase">Why Keiros?</p>
-                  <h3 className="font-headline text-3xl font-bold mt-2">Enterprise-Grade Features</h3>
+                  <h3 className="font-headline text-3xl font-bold mt-2">Precision & Reliability</h3>
                   <p className="mt-4 text-muted-foreground">We've built a comprehensive solution to tackle the most complex aspects of last-mile delivery.</p>
                 </div>
               </div>
