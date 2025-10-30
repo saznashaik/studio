@@ -6,6 +6,7 @@ import { ProblemSolutionSection } from '@/components/sections/problem-solution-s
 import { DemoVideoSection } from '@/components/sections/demo-video-section';
 import { FeaturesSection } from '@/components/sections/features-section';
 import { ConnectSection } from '@/components/sections/connect-section';
+import { HowItWorksSection } from '@/components/sections/how-it-works-section';
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
         <HeroSection />
         <ProblemSolutionSection />
         <DemoVideoSection />
+        <HowItWorksSection />
         <FeaturesSection />
         <ConnectSection />
       </main>
