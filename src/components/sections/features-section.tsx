@@ -59,15 +59,7 @@ export function FeaturesSection() {
 
   return (
     <section id="features" ref={sectionRef} className="w-full py-12">
-      <div className="container grid items-center justify-center gap-4 px-4 text-center md:px-6">
-        <div className="space-y-3">
-          <h2 className="font-headline text-3xl font-bold tracking-tighter md:text-4xl/tight">
-            Everything You Need for Flawless Delivery
-          </h2>
-          <p className="mx-auto max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Our platform is packed with powerful features designed to eliminate errors and boost efficiency.
-          </p>
-        </div>
+      <div className="container px-4 md:px-6">
         <div className="mx-auto grid w-full max-w-5xl grid-cols-1 gap-6 pt-12 sm:grid-cols-2">
           {features.map((feature, index) => (
             <Card 

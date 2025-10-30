@@ -15,7 +15,7 @@ export function DemoVideoSection() {
           <div className="aspect-video w-full overflow-hidden rounded-xl border shadow-2xl">
             <iframe 
               className="h-full w-full"
-              src="https://www.youtube.com/embed/VLiSrZBJMK6FgcGBZkBTt1LUw0kdjxO4?rel=0&autoplay=1&mute=1&loop=1&playlist=VLiSrZBJMK6FgcGBZkBTt1LUw0kdjxO4" 
+              src="https://www.youtube.com/embed/1VLiSrZBJMK6FgcGBZkBTt1LUw0kdjxO4?rel=0&autoplay=1&mute=1&loop=1&playlist=1VLiSrZBJMK6FgcGBZkBTt1LUw0kdjxO4" 
               title="Keiros Demo Video"
               allow="autoplay; encrypted-media"
               allowFullScreen
