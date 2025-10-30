@@ -10,6 +10,7 @@ import {
 import { Menu } from 'lucide-react';
 
 const navLinks = [
+  { href: "/", label: "Home" },
   { href: "/device", label: "Device" },
   { href: "/firmware", label: "Firmware" },
   { href: "/erp", label: "ERP Platform" },
