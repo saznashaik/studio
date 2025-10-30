@@ -1,11 +1,6 @@
-
-import Image from "next/image";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Card, CardContent } from "@/components/ui/card";
 
 export function DemoVideoSection() {
-  const videoPlaceholder = PlaceHolderImages.find(p => p.id === 'demo-video-placeholder');
-
   return (
     <section id="demo" className="w-full py-12 md:py-24 lg:py-32 bg-secondary/50">
       <div className="container px-4 md:px-6">
@@ -20,22 +15,14 @@ export function DemoVideoSection() {
         <div className="mt-12">
             <Card className="overflow-hidden shadow-2xl shadow-primary/20">
                 <CardContent className="p-0">
-                    {videoPlaceholder && (
-                      <div className="relative aspect-video">
-                          <Image 
-                            src={videoPlaceholder.imageUrl} 
-                            alt={videoPlaceholder.description}
-                            data-ai-hint={videoPlaceholder.imageHint}
-                            fill
-                            className="object-cover"
-                          />
-                          <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
-                            <div className="w-20 h-20 rounded-full bg-primary/80 flex items-center justify-center cursor-pointer hover:bg-primary transition-all backdrop-blur-sm">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-primary-foreground"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-                            </div>
-                          </div>
-                      </div>
-                    )}
+                  <div className="relative aspect-video">
+                    <iframe 
+                      className="absolute top-0 left-0 w-full h-full"
+                      src="https://drive.google.com/file/d/1VLiSrZBJMK6FgcGBZkBTt1LUw0kdjxO4/preview" 
+                      allow="autoplay"
+                      >
+                    </iframe>
+                  </div>
                 </CardContent>
             </Card>
         </div>

@@ -17,8 +17,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        body: ['PT Sans', 'sans-serif'],
-        headline: ['Poppins', 'sans-serif'],
+        body: ['EB Garamond', 'serif'],
+        headline: ['EB Garamond', 'serif'],
         code: ['monospace'],
       },
       colors: {
