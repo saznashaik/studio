@@ -5,7 +5,7 @@ import Image from "next/image";
 const steps = [
   {
     image:
-      "https://images.unsplash.com/photo-1567427018141-0584cfcbf1b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxvbmxpbmUlMjBzaG9wcGluZ3xlbnwwfHx8fDE3NjIyMDk2NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "https://static.vecteezy.com/system/resources/thumbnails/006/867/385/small_2x/gradient-of-place-order-design-online-choosing-items-vector.jpg",
     title: "Customer Orders",
     desc: "Online order placed",
   },
