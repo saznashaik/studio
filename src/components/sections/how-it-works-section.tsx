@@ -1,41 +1,36 @@
 
 import React from "react";
 import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const steps = [
   {
-    image:
-      "https://static.vecteezy.com/system/resources/thumbnails/006/867/385/small_2x/gradient-of-place-order-design-online-choosing-items-vector.jpg",
+    image: PlaceHolderImages.find((p) => p.id === "customer-ordering")?.imageUrl ?? "",
     title: "Customer Orders",
     desc: "Online order placed",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1544890225-2fde0e66f352?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbWFydCUyMGRldmljZXxlbnwwfHx8fDE3NjIyMDk3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    image: PlaceHolderImages.find((p) => p.id === "iot-device")?.imageUrl ?? "",
     title: "Keiros Device",
     desc: "Smart tracking activated",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWFydGglMjBzcGFjZXxlbnwwfHx8fDE3NjE3OTQyODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    image: PlaceHolderImages.find((p) => p.id === "satellite-view")?.imageUrl ?? "",
     title: "Satellite Location",
     desc: "Area identified from space",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1730317195705-8a265a59ed1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2MTgwMTY0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    image: PlaceHolderImages.find((p) => p.id === "city-map")?.imageUrl ?? "",
     title: "Driver Navigation",
     desc: "Route optimization",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1525953776754-6c4b7ee655ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhcGFydG1lbnQlMjBidWlsZGluZ3xlbnwwfHx8fDE3NjE3MzQxNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    image: PlaceHolderImages.find((p) => p.id === "apartment-building")?.imageUrl ?? "",
     title: "Indoor Pinpoint",
     desc: "Floor 10, Apt 1003",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1758523670564-d1d6a734dc0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYWNrYWdlJTIwZG9vcnN0ZXB8ZW58MHx8fHwxNzYxODAyMDYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    image: PlaceHolderImages.find((p) => p.id === "doorstep-delivery")?.imageUrl ?? "",
     title: "Proof & Sync",
     desc: "Photo & dashboard update",
   },
