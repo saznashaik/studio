@@ -89,14 +89,7 @@ export function InteractiveDemoSection() {
   const finalImage = PlaceHolderImages.find(p => p.id === 'operations-dashboard');
 
   return (
-    <section>
-        <div className="container text-center mb-12">
-            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">The Keiros Way: A Step-by-Step Journey</h2>
-            <p className="max-w-[900px] mx-auto text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed mt-4">
-              Follow a package from order to verified delivery, and see how our technology ensures precision at every turn.
-            </p>
-        </div>
-        
+    <section className="py-12 md:py-24 lg:py-32">
         <div ref={sectionRef} className="relative" style={{ height: `${demoSteps.length * 100}vh` }}>
             <div className="container sticky top-0 h-screen flex flex-col items-center justify-center">
                 <div className="w-full h-[60vh] lg:h-[70vh] flex flex-col lg:flex-row gap-8 items-center">
