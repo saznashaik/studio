@@ -1,6 +1,6 @@
-
+import React from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ShoppingCart, ToyBrick, Satellite, Route, ScanSearch, PackageCheck } from "lucide-react";
+import { ShoppingCart, ToyBrick, Satellite, Route, ScanSearch, PackageCheck, ChevronsRight } from "lucide-react";
 
 const steps = [
   {
@@ -49,23 +49,30 @@ export function HowItWorksSection() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl items-start gap-8 pt-12 sm:grid-cols-2 md:grid-cols-3">
-          {steps.map((step, index) => (
-            <Card key={index} className="bg-card text-left transform transition-all hover:-translate-y-1 hover:shadow-lg w-full">
-              <CardHeader className="flex flex-row items-start gap-4">
-                <div className="bg-primary/10 p-3 rounded-md">
-                  <step.icon className="h-6 w-6 text-primary" />
-                </div>
-                <div className="space-y-1">
-                  <p className="text-sm font-semibold text-primary">{`Step ${index + 1}`}</p>
-                  <CardTitle className="font-headline text-lg">{step.title}</CardTitle>
-                </div>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">{step.description}</p>
-              </CardContent>
-            </Card>
-          ))}
+        <div className="mt-12">
+          <div className="flex flex-col lg:flex-row items-center justify-center gap-8">
+            {steps.map((step, index) => (
+              <React.Fragment key={index}>
+                <Card className="bg-card text-left transform transition-all hover:-translate-y-1 hover:shadow-lg w-full max-w-sm lg:max-w-xs">
+                  <CardHeader className="flex flex-row items-start gap-4">
+                    <div className="bg-primary/10 p-3 rounded-md">
+                      <step.icon className="h-6 w-6 text-primary" />
+                    </div>
+                    <div className="space-y-1">
+                      <p className="text-sm font-semibold text-primary">{`Step ${index + 1}`}</p>
+                      <CardTitle className="font-headline text-lg">{step.title}</CardTitle>
+                    </div>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-muted-foreground">{step.description}</p>
+                  </CardContent>
+                </Card>
+                {index < steps.length - 1 && (
+                  <ChevronsRight className="h-8 w-8 text-muted-foreground rotate-90 lg:rotate-0 my-4 lg:my-0" />
+                )}
+              </React.Fragment>
+            ))}
+          </div>
         </div>
       </div>
     </section>
