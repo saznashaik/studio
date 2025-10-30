@@ -2,7 +2,7 @@
 "use client";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { LocateFixed, Navigation, ShieldCheck, AreaChart } from "lucide-react";
+import { LocateFixed, Navigation, ShieldCheck } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 
@@ -21,11 +21,6 @@ const features = [
     icon: ShieldCheck,
     title: "Verified Proof of Delivery",
     description: "Capture geo-tagged photo evidence at the precise point of delivery for undeniable confirmation.",
-  },
-  {
-    icon: AreaChart,
-    title: "Actionable Analytics",
-    description: "Sync all delivery data to a central dashboard to monitor performance, identify bottlenecks, and optimize operations.",
   },
 ];
 
@@ -60,7 +55,7 @@ export function FeaturesSection() {
   return (
     <section id="features" ref={sectionRef} className="w-full py-12">
       <div className="container px-4 md:px-6">
-        <div className="mx-auto grid w-full max-w-5xl grid-cols-1 gap-6 pt-12 sm:grid-cols-2">
+        <div className="mx-auto grid w-full max-w-5xl grid-cols-1 gap-6 pt-12 sm:grid-cols-2 lg:grid-cols-3">
           {features.map((feature, index) => (
             <Card 
               key={index} 
