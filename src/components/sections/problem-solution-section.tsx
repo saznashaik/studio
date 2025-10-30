@@ -117,7 +117,8 @@ export function ProblemSolutionSection() {
             ))}
           </div>
 
-          <div className={cn("mt-12 transition-all duration-700 ease-out delay-[500ms] transform", isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}>
+          <div className={cn("mt-12 transition-all duration-700 ease-out transform", isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}
+            style={{ transitionDelay: '500ms' }}>
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
               <div className="lg:col-span-1">
                 <div className="sticky top-28">
