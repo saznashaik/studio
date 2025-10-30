@@ -1,76 +1,89 @@
 import React from "react";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ShoppingCart, ToyBrick, Satellite, Route, ScanSearch, PackageCheck, ChevronsRight } from "lucide-react";
+import Image from "next/image";
 
 const steps = [
   {
-    icon: ShoppingCart,
-    title: "Customer places order",
-    description: "Our system gets an initial fix on the delivery zone the moment an order is placed online."
+    image:
+      "https://raw.createusercontent.com/8792c89b-0bf2-4225-b3ad-008b2b9fb3d1/",
+    title: "Customer Orders",
+    desc: "Online order placed",
   },
   {
-    icon: ToyBrick,
-    title: "Keiros device activates",
-    description: "A small, self-powered Keiros IoT device attached to the package automatically activates."
+    image:
+      "https://raw.createusercontent.com/4deefa16-765f-4301-8403-6283538e3a72/",
+    title: "Keiros Device",
+    desc: "Smart tracking activated",
   },
   {
-    icon: Satellite,
-    title: "Satellite provides location",
-    description: "Satellite and cellular networks provide a hyper-precise location of the broader delivery area."
+    image:
+      "https://raw.createusercontent.com/8792c89b-0bf2-4225-b3ad-008b2b9fb3d1/",
+    title: "Satellite Location",
+    desc: "Area identified from space",
   },
   {
-    icon: Route,
-    title: "Driver routed to building",
-    description: "The driver is routed to the correct building address using standard GPS navigation."
+    image:
+      "https://raw.createusercontent.com/abdfccf7-6ef1-446c-a43a-28bd7bef0727/",
+    title: "Driver Navigation",
+    desc: "Route optimization",
   },
   {
-    icon: ScanSearch,
-    title: "Keiros SDK pinpoints unit",
-    description: "Our proprietary SDK provides hyper-accurate indoor mapping to the exact unit, floor, and door."
+    image:
+      "https://raw.createusercontent.com/9fde1a1f-004c-4744-b25d-0464d6d5a725/",
+    title: "Indoor Pinpoint",
+    desc: "Floor 10, Apt 1003",
   },
   {
-    icon: PackageCheck,
-    title: "Package delivered with proof",
-    description: "The package is delivered with geo-tagged photo proof, and all data syncs to your dashboard."
-  }
+    image:
+      "https://raw.createusercontent.com/abdfccf7-6ef1-446c-a43a-28bd7bef0727/",
+    title: "Proof & Sync",
+    desc: "Photo & dashboard update",
+  },
 ];
 
 export function HowItWorksSection() {
   return (
-    <section className="w-full py-12 md:py-24 lg:py-32 bg-secondary/50">
+    <section id="how-it-works" className="w-full py-12 md:py-24 lg:py-32 bg-background">
       <div className="container px-4 md:px-6">
-        <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="space-y-3">
-            <h2 className="font-headline text-3xl font-bold tracking-tighter md:text-4xl/tight">
-              How It Works
-            </h2>
-            <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              A seamless journey from checkout to the customer's exact indoor location, powered by precision technology.
-            </p>
-          </div>
+        <div className="text-center mb-12 md:mb-24">
+          <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">
+            How It Works
+          </h2>
+          <p className="max-w-2xl mx-auto mt-4 text-muted-foreground md:text-xl/relaxed">
+            A seamless journey from order to doorstep in six elegant steps
+          </p>
         </div>
-        <div className="mt-12">
-          <div className="flex flex-col lg:flex-row items-center justify-center gap-8">
+
+        <div className="relative">
+          {/* Timeline line */}
+          <div className="hidden md:block absolute top-10 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-primary/50 to-transparent"></div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8">
             {steps.map((step, index) => (
-              <React.Fragment key={index}>
-                <Card className="bg-card text-left transform transition-all hover:-translate-y-1 hover:shadow-lg w-full max-w-sm lg:max-w-xs">
-                  <CardHeader className="flex flex-row items-start gap-4">
-                    <div className="bg-primary/10 p-3 rounded-md">
-                      <step.icon className="h-6 w-6 text-primary" />
-                    </div>
-                    <div className="space-y-1">
-                      <p className="text-sm font-semibold text-primary">{`Step ${index + 1}`}</p>
-                      <CardTitle className="font-headline text-lg">{step.title}</CardTitle>
-                    </div>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground">{step.description}</p>
-                  </CardContent>
-                </Card>
-                {index < steps.length - 1 && (
-                  <ChevronsRight className="h-8 w-8 text-muted-foreground rotate-90 lg:rotate-0 my-4 lg:my-0" />
-                )}
-              </React.Fragment>
+              <div
+                key={index}
+                className="text-center group relative flex flex-col items-center"
+              >
+                <div className="mb-8 flex justify-center relative z-10">
+                  <div className="w-20 h-20 bg-gradient-to-br from-primary/10 to-primary/20 border border-border group-hover:border-primary/50 rounded-full flex items-center justify-center group-hover:shadow-lg group-hover:shadow-primary/20 transition-all overflow-hidden">
+                    <Image
+                      src={step.image}
+                      alt={step.title}
+                      width={80}
+                      height={80}
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    />
+                  </div>
+                </div>
+
+                <div className="bg-card/50 group-hover:bg-card p-6 rounded-2xl border border-border group-hover:border-primary/30 transition-all backdrop-blur-sm w-full">
+                  <h3 className="font-semibold text-lg text-foreground mb-2 tracking-wide">
+                    {step.title}
+                  </h3>
+                  <p className="text-muted-foreground text-sm font-light">
+                    {step.desc}
+                  </p>
+                </div>
+              </div>
             ))}
           </div>
         </div>
