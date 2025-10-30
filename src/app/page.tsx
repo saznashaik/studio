@@ -14,11 +14,13 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <HeroSection />
-        <ProblemSolutionSection />
-        <DemoVideoSection />
-        <InteractiveDemoSection />
-        <FeaturesSection />
-        <ConnectSection />
+        <div className="space-y-24 md:space-y-32">
+          <ProblemSolutionSection />
+          <DemoVideoSection />
+          <InteractiveDemoSection />
+          <FeaturesSection />
+          <ConnectSection />
+        </div>
       </main>
       <Footer />
     </div>
