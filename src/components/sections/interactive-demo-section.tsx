@@ -11,32 +11,44 @@ import { BarChart } from 'lucide-react';
 const demoSteps = [
   {
     id: 1,
-    title: 'Order Placed & Located',
+    title: 'Customer places an order online',
     description: 'A customer places an order. Our system, integrated with satellite tech, gets an initial fix on the delivery zone.',
-    imageId: 'satellite-view'
+    imageId: 'customer-ordering'
   },
   {
     id: 2,
-    title: 'Driver Navigates',
+    title: 'Keiros device activates automatically',
+    description: 'A small Keiros IoT device lights up or activates with blue signals.',
+    imageId: 'iot-device'
+  },
+  {
+    id: 3,
+    title: 'Satellite locates the delivery area',
+    description: 'Satellite orbiting Earth, beam connecting to a highlighted location.',
+    imageId: 'satellite-view'
+  },
+  {
+    id: 4,
+    title: 'Delivery driver navigates to the destination',
     description: 'The delivery driver is routed to the building address using standard GPS navigation.',
     imageId: 'city-map'
   },
   {
-    id: 3,
-    title: 'Keiros Takes Over',
-    description: 'At the building, the Keiros SDK activates, providing hyper-accurate indoor mapping to the driver.',
+    id: 5,
+    title: 'Keiros.ai SDK pinpoints the exact indoor location',
+    description: 'At the building, the Keiros SDK activates, providing hyper-accurate indoor mapping to the driver to the 10th floor, Apartment 1003.',
     imageId: 'apartment-building'
   },
   {
-    id: 4,
-    title: 'Pinpoint Delivery',
-    description: 'The driver is guided to the exact apartment, office, or drop-off point, like Apartment 1003 on the 10th floor.',
+    id: 6,
+    title: 'Package is delivered with proof',
+    description: 'The driver is guided to the exact apartment, office, or drop-off point, and a photo confirms the delivery.',
     imageId: 'doorstep-delivery'
   },
   {
-    id: 5,
-    title: 'Proof & Sync',
-    description: 'A photo confirms the delivery at the correct location, and all data is instantly synced to the operations dashboard for full visibility.',
+    id: 7,
+    title: 'Data syncs to the operations dashboard',
+    description: 'All data is instantly synced to the operations dashboard for full visibility.',
     imageId: 'operations-dashboard'
   }
 ];

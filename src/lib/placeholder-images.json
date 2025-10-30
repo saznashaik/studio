@@ -1,6 +1,18 @@
 {
   "placeholderImages": [
     {
+      "id": "customer-ordering",
+      "description": "A person using a laptop to order something online.",
+      "imageUrl": "https://images.unsplash.com/photo-1567427018141-0584cfcbf1b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxvbmxpbmUlMjBzaG9wcGluZ3xlbnwwfHx8fDE3NjIyMDk2NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "online shopping"
+    },
+    {
+      "id": "iot-device",
+      "description": "A small IoT device with a glowing blue light.",
+      "imageUrl": "https://images.unsplash.com/photo-1544890225-2fde0e66f352?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbWFydCUyMGRldmljZXxlbnwwfHx8fDE3NjIyMDk3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart device"
+    },
+    {
       "id": "satellite-view",
       "description": "A view of Earth from a satellite in space.",
       "imageUrl": "https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWFydGglMjBzcGFjZXxlbnwwfHx8fDE3NjE3OTQyODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
