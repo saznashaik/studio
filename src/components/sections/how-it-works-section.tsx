@@ -1,40 +1,41 @@
+
 import React from "react";
 import Image from "next/image";
 
 const steps = [
   {
     image:
-      "https://raw.createusercontent.com/8792c89b-0bf2-4225-b3ad-008b2b9fb3d1/",
+      "https://images.unsplash.com/photo-1567427018141-0584cfcbf1b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxvbmxpbmUlMjBzaG9wcGluZ3xlbnwwfHx8fDE3NjIyMDk2NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
     title: "Customer Orders",
     desc: "Online order placed",
   },
   {
     image:
-      "https://raw.createusercontent.com/4deefa16-765f-4301-8403-6283538e3a72/",
+      "https://images.unsplash.com/photo-1544890225-2fde0e66f352?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbWFydCUyMGRldmljZXxlbnwwfHx8fDE3NjIyMDk3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
     title: "Keiros Device",
     desc: "Smart tracking activated",
   },
   {
     image:
-      "https://raw.createusercontent.com/8792c89b-0bf2-4225-b3ad-008b2b9fb3d1/",
+      "https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWFydGglMjBzcGFjZXxlbnwwfHx8fDE3NjE3OTQyODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
     title: "Satellite Location",
     desc: "Area identified from space",
   },
   {
     image:
-      "https://raw.createusercontent.com/abdfccf7-6ef1-446c-a43a-28bd7bef0727/",
+      "https://images.unsplash.com/photo-1730317195705-8a265a59ed1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2MTgwMTY0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
     title: "Driver Navigation",
     desc: "Route optimization",
   },
   {
     image:
-      "https://raw.createusercontent.com/9fde1a1f-004c-4744-b25d-0464d6d5a725/",
+      "https://images.unsplash.com/photo-1525953776754-6c4b7ee655ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhcGFydG1lbnQlMjBidWlsZGluZ3xlbnwwfHx8fDE3NjE3MzQxNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
     title: "Indoor Pinpoint",
     desc: "Floor 10, Apt 1003",
   },
   {
     image:
-      "https://raw.createusercontent.com/abdfccf7-6ef1-446c-a43a-28bd7bef0727/",
+      "https://images.unsplash.com/photo-1758523670564-d1d6a734dc0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYWNrYWdlJTIwZG9vcnN0ZXB8ZW58MHx8fHwxNzYxODAyMDYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
     title: "Proof & Sync",
     desc: "Photo & dashboard update",
   },
