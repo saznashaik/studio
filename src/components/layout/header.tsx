@@ -15,9 +15,6 @@ export function Header() {
         </div>
         <nav className="hidden items-center gap-4 text-sm font-medium md:flex">
           <Button variant="ghost" asChild>
-            <Link href="#features">Features</Link>
-          </Button>
-          <Button variant="ghost" asChild>
             <Link href="#solution">Solution</Link>
           </Button>
           <Button variant="ghost" asChild>
