@@ -9,8 +9,8 @@
     {
       "id": "iot-device",
       "description": "A small IoT device with a glowing blue light.",
-      "imageUrl": "https://images.unsplash.com/photo-1544890225-2fde0e66f352?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbWFydCUyMGRldmljZXxlbnwwfHx8fDE3NjIyMDk3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "smart device"
+      "imageUrl": "https://raw.createusercontent.com/abdfccf7-6ef1-446c-a43a-28bd7bef0727/e64299b9-2917-4860-96b6-17b4a22c5b56/image.png",
+      "imageHint": "smart keypad"
     },
     {
       "id": "satellite-view",
